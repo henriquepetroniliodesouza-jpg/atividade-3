@@ -1,0 +1,75 @@
+
+/* PAGINA */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* CABECALHO */
+header {
+    background-color: #211c17;
+    color: #d6b779;
+    padding: 20px;
+    text-align: center;
+    padding: 15px;
+}
+
+header nav a {
+    text-decoration: none;
+    color: white;
+    margin-left: 10px;
+    padding: 15px;
+
+}
+
+/* IMAGEM PRINCIPAL */
+main {
+    background-image: url("imagens/fotos/filosofia.jpg");
+    background-size: cover;
+    background-position: center;
+    min-height: 500px;
+    padding: 80px 20px;
+    text-align: center;
+    color: white;
+}
+
+/* TEXTO SOBRE A IMAGEM */
+.divum {
+    max-width: 750px;
+    margin: auto;
+    padding: 30px;
+}
+
+.divum h1 {
+    color: #e4c58a;
+    font-size: 42px;
+    text-shadow: 2px 2px 5px black;
+}
+
+.divum p {
+    font-size: 18px;
+    line-height: 1.6;
+    text-shadow: 1px 1px 5px black;
+}
+
+/* BOTAO */
+button {
+    background-color: #b18b50;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    margin-top: 15px;
+    font-size: 20px;
+    text-shadow: 1px 1px 5px black;
+
+
+    
+}
+
+/* RODAPE */
+footer {
+    background-color: #211c17;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
