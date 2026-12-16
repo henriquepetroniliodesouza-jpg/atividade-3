@@ -1,11 +1,11 @@
 
-/* PAGINA */
-body {
-    margin: 0;
-    font-family: Arial, sans-serif;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
+
+  body {
+    background: linear-gradient(135deg, #fff3d6, #f5d69b);
+    margin: 0px;
+    padding: 0px;
+
+
 }
 
 /* CABECALHO */
@@ -91,11 +91,11 @@ footer {
 .introducao {
     padding: 20px;
     text-align: center;
-    background-color: #fab623;
+    
 }
 
 .introducao h1 {
-    color: #fffdfb;
+    color: #ff8811;
     font-size: 42px;
    
 }
@@ -110,23 +110,26 @@ footer {
     flex-wrap: wrap;
     justify-content: center;
     padding: 30px 20px;
-    background-color: #f5b62f;
+    background-color: #fcd98f;
+    gap: 30px;
 }
 
 
+
+
 .card {
-    background-color: white;
-    padding: 20px;
-    margin: 15px;
-    border-radius: 12px;
-    width: 330px;
+    width: 280px;
+    padding: 16px;
     box-sizing: border-box;
-    box-shadow: 0px 3px 10px #00000015;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0px 3px 10px rgba(0, 0, 0, 0.15);
+    
 }
 
 .card img {
     width: 100%;
-    height: 220px;
+    height: 190px;
     object-fit: cover;
     border-radius: 8px;
 }
@@ -150,16 +153,14 @@ footer {
 }
 
 
-
 .lista {
-    padding: 40px;
-    background-color: #f2f0eb;
+    padding: 45px 20px;
     text-align: center;
 }
 
 .lista h1 {
     color: #8b642b;
-    font-size: 30px;
+    font-size: 28px;
     margin-bottom: 25px;
 }
 
@@ -167,5 +168,48 @@ footer {
     display: inline-block;
     text-align: left;
     line-height: 2;
-    font-size: 18px;
+    font-size: 17px;
+}
+
+
+
+.form form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+
+@media (max-width: 900px) {
+    .catalogo {
+        grid-template-columns: repeat(2, 280px);
+    }
+}
+
+@media (max-width: 600px) {
+    .catalogo {
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+}
+
+
+.video {
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.video iframe {
+    max-width: 560px;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    height: auto;
+}
+
+
+.form form h1 {
+    flex-basis: 100%;
+    text-align: center;
 }
